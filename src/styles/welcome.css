@@ -1,0 +1,39 @@
+.welcome-container{
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    margin-top: auto;
+}
+
+.welcome-container h1{
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 2px 0;
+}
+.welcome-description{
+    width: 80%;
+    opacity: 0.5;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.welcome-container button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.primary {
+  background: #7b47e4;
+  color: #fff;
+}
+
+.secondary {
+  background: #d3c7e8;
+  color: #000;
+}
