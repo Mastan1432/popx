@@ -1,0 +1,78 @@
+.account-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom:1px dashed rgba(131, 126, 126, 0.59);
+}
+
+
+
+.heading{
+    background: #ffffff;
+    font-size: 8px;
+    padding: 5px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+}
+.heading button {
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  background: #e44747;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.profile{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image img{
+    height: 60px;
+    width: 60px;
+    border: 2px solid #7b47e4;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.camera-icon {
+  position: relative;
+  bottom: -10px;
+  right: 20px;
+  width: 20px;
+  height: 20px;
+  font-size: 19px;
+  border-radius: 50%;
+}
+
+.details{
+    font-size: 6px;
+}
+.details h1{
+    font-weight:600;
+}
+
+.email{
+    opacity: 0.6;
+}
+
+
+.description{
+    font-size: 12px;
+    padding: 10px;
+    text-align: justify;
+}
+
+

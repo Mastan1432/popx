@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.login-container {
+  width: 300px;
+  padding: 12px ;
+  background: #f7f7f7;
+  padding: 12px;
+
+}
+
+.login-container h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+.login-container p{
+    color: #747479;
+    font-size: 14px;
+}
+
+
+.inputs-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+fieldset {
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  background: #f7f7f7;
+}
+
+
+legend {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6c2bd9;
+}
+
+legend span {
+  color: #ff4d4f;
+}
+
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 12px;
+  background: transparent;
+  color: #1d1d1f;
+}
+
+
+fieldset:focus-within {
+  border-color: #7b47e4;
+}
+
+
+
+
+.primary {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #7b47e4;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  background: #d3c7e8;
+  cursor: not-allowed;
+}
